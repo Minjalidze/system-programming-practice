@@ -1,0 +1,1 @@
+addl	%edx, %eax - инструкция сложения edx+eax в eax.

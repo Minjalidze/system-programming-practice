@@ -1,0 +1,21 @@
+        -:    0:Source:abs_example_fix.c
+        -:    0:Graph:abs_example_fix.gcno
+        -:    0:Data:abs_example_fix.gcda
+        -:    0:Runs:1
+        -:    1:#include <stdio.h>
+        -:    2:
+        2:    3:int absolute_value(int x) {
+        2:    4:    if (x >= 0) {
+        1:    5:        return x;
+        -:    6:    } else {
+        1:    7:        return -x;
+        -:    8:    }
+        -:    9:}
+        -:   10:
+        1:   11:int main() {
+        1:   12:    int result1 = absolute_value(42);
+        1:   13:    printf("%d\n", result1);
+        1:   14:    int result2 = absolute_value(-15);
+        1:   15:    printf("%d\n", result2);
+        1:   16:    return 0;
+        -:   17:}

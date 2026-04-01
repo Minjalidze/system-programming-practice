@@ -1,0 +1,18 @@
+1.
+команда: "echo $$".
+вывод: echo_result.txt
+2. 
+команда: ls /proc.
+вывод: ls_proc_result.txt
+3.
+команда: cd /proc/$$ && ls.
+вывод: current_proc_ls_result.txt
+4.
+команда: ls fd.
+вывод: current_proc_ls_fd_result.txt
+------------------------
+1. ls -l /proc/$$/fd
+
+0 - stdin: чтение потока ввода(input)
+1 - stdout: чтение потока вывода(output)
+2 - stderr: чтение потока ошибок(error)

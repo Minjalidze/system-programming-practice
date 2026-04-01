@@ -1,0 +1,18 @@
+1. От младших к старшим:
+Адрес global_var: 0x5600a2883010
+Адрес static_var_initialized: 0x5600a2883014
+Адрес static_var_uninitialized: 0x5600a288301c
+Адрес данных в heap_var: 0x5600d1ccf2a0
+Адрес heap_var (указатель): 0x7ffc87b22020
+Адрес local_var: 0x7ffc87b2201c
+
+2.
+data - global_var, static_var_initialized, static_var_uninitialized
+heap - данные в heap_var
+stack - local_var, указатель на heap_var.
+
+global_var и static_var_initialized - это инициализированные, которые размещаюстя в сегменте .data
+static_var_uninitialized это неинициализированные данные, которые размещаются в сегменте .bss
+
+3. все виртуальные адреса(нестатические данные) могут меняться из-за рандомизации адресов данных в памяти из-за ASLR
+4. относительные адреса в которых хранятся статические данные
